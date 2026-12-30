@@ -109,17 +109,17 @@ module AmazonSellingPartners
         # Far East
         'SG' => {
           marketplace_id: 'A19VAU5U5O7RUS',
-          region: 'fa',
+          region: 'fe',
           seller_central_url: 'https://sellercentral.amazon.sg'
         },
         'AU' => {
           marketplace_id: 'A39IBJ37TRP1C6',
-          region: 'fa',
+          region: 'fe',
           seller_central_url: 'https://sellercentral.amazon.com.au'
         },
         'JP' => {
           marketplace_id: 'A1VC38T7YXB528',
-          region: 'fa',
+          region: 'fe',
           seller_central_url: 'https://sellercentral.amazon.co.jp'
         }
       }.freeze
